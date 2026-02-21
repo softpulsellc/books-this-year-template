@@ -1,0 +1,55 @@
+workflows:
+  ios-release:
+    name: iOS Release
+    max_build_duration: 60
+    instance_type: mac_mini_m1
+    
+    integrations:
+      app_store_connect: Codemagic
+    
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.ahwalli.booksThisYear
+      flutter: stable
+      xcode: 15.0
+      cocoapods: default
+      vars:
+        APP_STORE_APPLE_ID: "6757117663"
+        APPLE_TEAM_ID: "B5PNRRJ586"
+    
+    scripts:
+      - name: Get Flutter packages
+        script: |
+          flutter pub get
+      
+      - name: Install CocoaPods dependencies
+        script: |
+          cd ios && pod install
+      
+      - name: Set up code signing settings on Xcode project
+        script: |
+          xcode-project use-profiles
+      
+      - name: Flutter build ipa
+        script: |
+          flutter build ipa --release \
+            --build-name=1.0.0 \
+            --build-number=$(($(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID") + 1))
+    
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+      - flutter_drive.log
+    
+    publishing:
+      app_store_connect:
+        auth: integration
+        
+        # Submit to TestFlight for beta testing
+        submit_to_testflight: true
+        beta_groups:
+          - "App Store Connect Users"
+        
+        # Don't submit to App Store review automatically
+        submit_to_app_store: false

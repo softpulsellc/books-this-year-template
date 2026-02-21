@@ -1,0 +1,503 @@
+{
+  "@@locale": "ru",
+  "appName": "Книги в Этом Году",
+  "home": "Главная",
+  "library": "Библиотека",
+  "stats": "Статистика",
+  "settings": "Настройки",
+  "booksThisYear": "Книги в Этом Году",
+  "booksFinished": "Прочитано Книг",
+  "yearlyGoal": "Цель Чтения (Годовая)",
+  "booksRemaining": "Осталось {count} книг",
+  "@booksRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalReached": "Цель достигнута! 🎉",
+  "quickAdd": "Быстрое Добавление",
+  "addBook": "Добавить Книгу",
+  "editBook": "Редактировать Книгу",
+  "bookTitle": "Название Книги",
+  "author": "Автор",
+  "status": "Статус",
+  "toRead": "К Прочтению",
+  "reading": "Читаю",
+  "finished": "Прочитано",
+  "abandoned": "Заброшено",
+  "startDate": "Дата Начала",
+  "finishDate": "Дата Окончания",
+  "tags": "Теги",
+  "tagsHint": "Фантастика, Научная Фантастика, Классика",
+  "genre": "Жанр",
+  "selectGenre": "Выбрать Жанр",
+  "fiction": "Художественная Литература",
+  "nonFiction": "Нехудожественная Литература",
+  "mystery": "Детектив",
+  "thriller": "Триллер",
+  "romance": "Романтика",
+  "scienceFiction": "Научная Фантастика",
+  "fantasy": "Фэнтези",
+  "biography": "Биография",
+  "history": "История",
+  "selfHelp": "Саморазвитие",
+  "business": "Бизнес",
+  "philosophy": "Философия",
+  "poetry": "Поэзия",
+  "other": "Другое",
+  "addBookImage": "Добавить Изображение Книги",
+  "takePhoto": "Сделать Фото",
+  "chooseFromGallery": "Выбрать из Галереи",
+  "removeImage": "Удалить Изображение",
+  "currentlyReading": "Сейчас Читаю",
+  "notes": "Заметки",
+  "addNote": "Добавить Заметку",
+  "save": "Сохранить",
+  "cancel": "Отмена",
+  "delete": "Удалить",
+  "search": "Поиск",
+  "filter": "Фильтр",
+  "all": "Все",
+  "noBooks": "Пока нет книг",
+  "noBooksDescription": "Начните отслеживать свое чтение",
+  "recentlyAdded": "Недавно Добавленные",
+  "toReadList": "Список для Чтения",
+  "favorites": "Мои Избранные",
+  "totalFinished": "Всего Прочитано",
+  "finishedThisMonth": "В Этом Месяце",
+  "topAuthor": "Топ Автор",
+  "averageTime": "Среднее Время",
+  "days": "{count} дней",
+  "@days": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "advancedStats": "Расширенная Статистика",
+  "monthlyBreakdown": "Разбивка по Месяцам",
+  "tagDistribution": "Распределение Тегов",
+  "genreDistribution": "Распределение Жанров",
+  "last30Days": "Последние 30 Дней",
+  "premiumRequired": "Требуется Premium",
+  "premiumFeature": "Эта функция доступна для премиум-пользователей",
+  "unlockPremium": "Разблокировать с Premium",
+  "getPremium": "Получить Premium",
+  "yearlySubscription": "Годовая Подписка",
+  "lifetimePurchase": "Пожизненная Покупка",
+  "bestValue": "Лучшее Предложение",
+  "restorePurchases": "Восстановить Покупки",
+  "purchaseSuccess": "Покупка успешна!",
+  "purchaseFailed": "Покупка не удалась",
+  "purchaseCancelled": "Покупка отменена",
+  "restoreSuccess": "Покупки восстановлены",
+  "restoreFailed": "Нет покупок для восстановления",
+  "export": "Экспорт",
+  "exportCSV": "Экспорт CSV",
+  "exportPDF": "Экспорт PDF",
+  "backup": "Резервная Копия",
+  "restore": "Восстановить",
+  "createBackup": "Создать Резервную Копию",
+  "restoreBackup": "Восстановить Резервную Копию",
+  "backupSuccess": "Резервная копия создана",
+  "restoreSuccess": "Резервная копия восстановлена",
+  "theme": "Тема",
+  "light": "Светлая",
+  "dark": "Темная",
+  "language": "Язык",
+  "about": "О Приложении",
+  "privacy": "Политика Конфиденциальности",
+  "terms": "Условия Использования",
+  "version": "Версия",
+  "setGoal": "Установить Цель",
+  "editGoal": "Изменить Цель",
+  "enterGoal": "Введите вашу годовую цель",
+  "confirmDelete": "Удалить эту книгу?",
+  "yes": "Да",
+  "no": "Нет",
+  "required": "Обязательно",
+  "optional": "Необязательно",
+  "addFinishDate": "Добавить дату окончания?",
+  "addFinishDateDescription": "Эта книга отмечена как прочитанная, но не имеет даты окончания",
+  
+  "searchBookOnline": "Поиск Книги Онлайн",
+  "searchOnline": "Поиск Онлайн",
+  "manualEntry": "Ручной Ввод",
+  "scanBarcode": "Сканировать Штрих-код",
+  "scanBarcodeHint": "Отсканируйте штрих-код на обратной стороне книги",
+  "purchaseLog": "Журнал Покупок",
+  "lendingInfo": "Информация о Займе",
+  "purchaseDate": "Дата Покупки",
+  "platform": "Платформа",
+  "price": "Цена",
+  "borrowedDate": "Дата Займа",
+  "dueDate": "Срок Возврата",
+  "lender": "Заимодавец",
+  "notesOptional": "Заметки (Необязательно)",
+  "isbn": "ISBN",
+  "pageCount": "Количество Страниц",
+  "publishedDate": "Дата Публикации",
+  "description": "Описание",
+  "publisher": "Издательство",
+  "addToFavorites": "Добавить в Избранное",
+  "removeFromFavorites": "Удалить из Избранного",
+  "noFavorites": "Пока нет избранных книг",
+  "camera": "Камера",
+  "gallery": "Галерея",
+  "selectDate": "Выбрать Дату",
+  "today": "Сегодня",
+  "autoDateEnabled": "Автоматическая дата установлена",
+  "currentPage": "Текущая Страница",
+  "readingProgress": "Прогресс Чтения",
+  "daysReading": "Дней чтения",
+  "addPhoto": "Добавить Фото",
+  "takePhotoNote": "Сделать Фото для Заметки",
+  "choosePhotoNote": "Выбрать Фото для Заметки",
+  "noResultsFound": "Книги не найдены",
+  "pages": "страниц",
+  "onboarding1Title": "Отслеживайте Свой Путь Чтения",
+  "onboarding1Description": "Ведите учет всех книг, которые вы читаете в течение года. Ставьте цели и следите за своим прогрессом.",
+  "onboarding2Title": "Организуйте Свою Библиотеку",
+  "onboarding2Description": "Категоризируйте книги по статусу, добавляйте теги и создавайте свой личный список для чтения.",
+  "onboarding3Title": "Делайте Заметки и Отслеживайте Прогресс",
+  "onboarding3Description": "Добавляйте заметки с фотографиями, отслеживайте прогресс чтения и просматривайте подробную статистику.",
+  "onboarding4Title": "Разблокируйте Premium Функции",
+  "onboarding4Description": "Получите доступ к расширенной статистике, неограниченному количеству книг и экспорту данных о чтении.",
+  "getStarted": "Начать",
+  "next": "Далее",
+  "skip": "Пропустить",
+  "bookDetails": "Детали Книги",
+  "searchMillionsOfBooks": "Ищите миллионы книг онлайн",
+  "unknownAuthor": "Неизвестный Автор",
+  "editPurchaseInfo": "Редактировать Информацию о Покупке",
+  "editLendingInfo": "Редактировать Информацию о Займе",
+  "photoNote": "Фото заметка",
+  "tapHeartToAddFavorites": "Нажмите на значок сердца на любой книге, чтобы добавить в избранное",
+  "textNote": "Текстовая заметка",
+  "noToReadBooks": "В вашем списке для чтения пока нет книг",
+  "howToAddBook": "Как вы хотите добавить книгу?",
+  "searchOnlineDescription": "Ищите миллионы книг онлайн",
+  "manualEntryDescription": "Введите данные книги вручную",
+  "bookAddedSuccessfully": "Книга успешно добавлена!",
+  "markAsRead": "Отметить как Прочитанное",
+  "selectFinishDate": "Выбрать Дату Окончания",
+  "updatePage": "Обновить Страницу",
+  "pageProgress": "Прогресс Страницы",
+  "readingGoal": "Цель Чтения",
+  "appearance": "Внешний Вид",
+  "data": "Данные",
+  "aboutApp": "О Приложении",
+  "upgradeToPremium": "Перейти на Premium",
+  "unlockAllFeatures": "Разблокировать все функции",
+  "exportData": "Экспорт Данных",
+  "exportDataSubtitle": "Экспорт в CSV или PDF",
+  "backupData": "Резервная Копия",
+  "backupDataSubtitle": "Создать резервную копию данных",
+  "rateApp": "Оценить Приложение",
+  "shareWithFriends": "Поделиться с Друзьями",
+  "feedback": "Обратная Связь",
+  "couldNotOpenStore": "Не удалось открыть магазин",
+  "couldNotOpenEmail": "Не удалось открыть почту",
+  "csvCreated": "CSV файл создан",
+  "pdfCreated": "PDF файл создан",
+  "exportError": "Ошибка экспорта",
+  "pdfError": "Ошибка создания PDF",
+  "settingsLoadError": "Не удалось загрузить настройки",
+  "excelCompatible": "Совместимо с Excel",
+  "printableReport": "Печатный отчет",
+  "books": "книг",
+  "inYourFavorites": "в избранном",
+  "goodMorning": "Доброе утро",
+  "goodAfternoon": "Добрый день",
+  "goodEvening": "Добрый вечер",
+  "updatePageTitle": "Обновить Страницу",
+  "coverPhoto": "Фото Обложки",
+  "removeCover": "Удалить Обложку",
+  "completed": "завершено",
+  "seeAll": "Смотреть Все",
+  "dailyStreak": "Ежедневная Серия",
+  "mon": "Пн",
+  "tue": "Вт",
+  "wed": "Ср",
+  "thu": "Чт",
+  "fri": "Пт",
+  "sat": "Сб",
+  "sun": "Вс",
+  "streakDays": "Серия {count} дней",
+  "@streakDays": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepItUp": "Так держать!",
+  "startReading": "Начните читать сегодня!",
+  "expandYourLibrary": "Расширьте свою библиотеку",
+  "tips": "Советы",
+  "tipSearchOnline": "Ищите онлайн, чтобы найти книги с обложками и деталями автоматически",
+  "tipBarcode": "Отсканируйте штрих-код книги для быстрого ввода",
+  "tipManual": "Используйте ручной ввод для книг, не найденных онлайн",
+  "notifications": "Уведомления",
+  "noNotifications": "Нет уведомлений",
+  "noNotificationsDescription": "Вы в курсе всего! Проверьте позже для обновлений.",
+  "showMore": "Показать больше",
+  "showLess": "Показать меньше",
+  "noAds": "Без Рекламы",
+  "noAdsDesc": "Наслаждайтесь чтением без прерываний",
+  "unlimitedBooks": "Неограниченные Книги",
+  "unlimitedBooksDesc": "Добавляйте сколько угодно книг",
+  "advancedStatsDesc": "Детальная аналитика и графики",
+  "cloudBackup": "Облачное Резервирование",
+  "cloudBackupDesc": "Храните данные в безопасности и синхронизации",
+  "pdfExport": "Экспорт PDF",
+  "pdfExportDesc": "Экспортируйте список книг в PDF",
+  "customThemes": "Пользовательские Темы",
+  "customThemesDesc": "Персонализируйте опыт чтения",
+  "year": "год",
+  "subscribe": "Подписаться Сейчас",
+  "cancelAnytime": "Отмена в любое время",
+  "noPurchasesToRestore": "Нет покупок для восстановления",
+  "welcomeToPremium": "Добро пожаловать в Premium! Наслаждайтесь всеми функциями.",
+  "continueText": "Продолжить",
+  "close": "Закрыть",
+  "yearlyPrice": "$15.99/год",
+  "onboardingPremiumTitle": "Раскройте Весь Потенциал",
+  "onboardingPremiumSubtitle": "Получите максимум от вашего читательского пути",
+  "maybeLater": "Может Позже",
+  "sortBy": "Сортировать по",
+  "recentlyAddedSort": "Недавно добавленные",
+  "bookTitleSort": "Название книги",
+  "authorNameSort": "Имя автора",
+  "booksCount": "{count} книг",
+  "@booksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "congratsGoalReached": "Поздравляем! Вы достигли цели!",
+  "readingStreak": "Серия Чтения",
+  "currentStreak": "Текущая Серия",
+  "longestStreak": "Самая Длинная Серия",
+  "thisWeek": "Эта Неделя",
+  "monthlyReading": "Ежемесячное Чтение",
+  "detailedStats": "Подробная Статистика",
+  "totalBooks": "Всего Книг",
+  "totalPages": "Всего Страниц",
+  "avgPagesPerBook": "Ср. Страниц/Книга",
+  "avgDaysPerBook": "Ср. Дней/Книга",
+  "mostReadGenre": "Самый Читаемый Жанр",
+  "mostReadAuthor": "Самый Читаемый Автор",
+  "completionRate": "Процент Завершения",
+  "pagesRead": "Прочитано Страниц",
+  "percentCompleted": "{percent}% завершено",
+  "@percentCompleted": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "removeCoverPhoto": "Удалить Обложку",
+  "notificationTitle": "Уведомление",
+  "markAsReadNotification": "Отметить как прочитанное",
+  "deleteNotification": "Удалить",
+  "colorTheme": "Цветовая Тема",
+  "settingsLoadError": "Не удалось загрузить настройки",
+  "lastBackup": "Последняя копия: {date}",
+  "@lastBackup": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "noBackupYet": "Резервной копии пока нет",
+  "backupNow": "Создать копию",
+  "backupSubtitle": "Сохраните книги в облако",
+  "restoreNow": "Восстановить",
+  "restoreSubtitle": "Восстановить копию из облака",
+  "booksBackedUp": "{count} книг успешно сохранено",
+  "@booksBackedUp": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "backupFailed": "Ошибка резервного копирования",
+  "restoreConfirmTitle": "Восстановить Копию",
+  "restoreConfirmMessage": "Копия из облака будет восстановлена. Ваши существующие книги будут сохранены, книги из копии будут добавлены. Продолжить?",
+  "booksRestored": "{count} книг успешно восстановлено",
+  "@booksRestored": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "restoreFailed": "Ошибка восстановления",
+  "shareAppMessage": "Попробуйте приложение Книги Этого Года! Отслеживайте цели чтения и управляйте коллекцией. \ud83d\udcda\n\nhttps://play.google.com/store/apps/details?id=com.example.booksthisyear",
+  "shareAppSubject": "Книги Этого Года",
+  "feedbackEmailSubject": "Книги Этого Года - Отзыв",
+  "feedbackEmailBody": "Здравствуйте,\n\n",
+  "statsLoading": "Загрузка статистики...",
+  "statsError": "Не удалось загрузить статистику",
+  "startReadingToday": "Начните читать сегодня и создайте серию!",
+  "booksLabel": "Книги",
+  "addFavoritesHint": "Добавьте любимые книги в избранное\nи легко находите их",
+  "tapHeartHint": "Нажмите на сердечко на карточке книги",
+  "noCurrentlyReading": "Вы сейчас не читаете ни одной книги",
+  "selectBookToRead": "Выберите книгу и начните читать",
+  "selectBook": "Выбрать Книгу \u2192",
+  "tryDifferentKeywords": "Попробуйте другие ключевые слова\nили добавьте новую книгу",
+  "booksPerMonthGreat": "Вы читаете {count} книг в месяц - отличный темп!",
+  "@booksPerMonthGreat": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "booksPerMonthSteady": "Вы читаете {count} книг в месяц - стабильный прогресс.",
+  "@booksPerMonthSteady": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "totalBooksRead": "Вы прочитали {count} книг в этом году. Каждая книга важна!",
+  "@totalBooksRead": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesReadInsight": "Вы прочитали {pages} страниц - это {books} средних книг!",
+  "@pagesReadInsight": {
+    "placeholders": {
+      "pages": {"type": "int"},
+      "books": {"type": "int"}
+    }
+  },
+  "pagesPerDayBookworm": "{count} страниц в день - книжный червь!",
+  "@pagesPerDayBookworm": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesPerDayAverage": "Вы читаете в среднем {count} страниц в день.",
+  "@pagesPerDayAverage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "addBooksForStats": "Добавьте книги для создания личной статистики!",
+  "everyBookIsAStep": "Каждая книга - это шаг. Продолжайте!",
+  "addGenreHint": "Добавьте жанры к книгам\nдля обогащения статистики",
+  "halfwayThere": "\ud83d\udcda Вы прошли половину! Продолжайте!",
+  "everyBookNewWorld": "\u2728 Каждая книга - новый мир. Продолжайте читать!",
+  "firstStepImportant": "\ud83d\udcd6 Первый шаг самый важный. Начните!",
+  "goalBooksCount": " / {count} книг",
+  "@goalBooksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "tooltipBooks": "{count} книг",
+  "@tooltipBooks": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysCount": "{count} дней",
+  "@daysCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingStreakLabel": "Серия чтения",
+  "streakDaysLabel": "Дней Серии",
+  "streakDaysFire": "{count} дней серии! \ud83d\udd25",
+  "@streakDaysFire": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepStreakAlive": "Сохрани свою серию в {count} дней!",
+  "@keepStreakAlive": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "didntReadToday": "Вы сегодня не читали, не потеряйте серию!",
+  "greatStreak": "\ud83d\udd25 {count} дней серии! Вы молодец!",
+  "@greatStreak": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalCompleted": "\ud83c\udf89 Вы достигли годовой цели! Установить новую?",
+  "monthJan": "Я",
+  "monthFeb": "Ф",
+  "monthMar": "М",
+  "monthApr": "А",
+  "monthMay": "М",
+  "monthJun": "И",
+  "monthJul": "И",
+  "monthAug": "А",
+  "monthSep": "С",
+  "monthOct": "О",
+  "monthNov": "Н",
+  "monthDec": "Д",
+  "dayMon": "Пн",
+  "dayTue": "Вт",
+  "dayWed": "Ср",
+  "dayThu": "Чт",
+  "dayFri": "Пт",
+  "daySat": "Сб",
+  "daySun": "Вс",
+  "viewOnboarding": "Посмотреть Учебник",
+  "tutorial": "Учебник",
+  "onboardingWelcomeTitle": "Ваше Читательское Путешествие\nНачинается Здесь",
+  "onboardingWelcomeSubtitle": "Отслеживайте книги,\nделайте заметки и достигайте целей",
+  "onboardingTrackTitle": "Отслеживайте Всё",
+  "onboardingTrackFeature1": "Прочитанные и желаемые книги",
+  "onboardingTrackFeature2": "Заметки и цитаты",
+  "onboardingTrackFeature3": "Детальная статистика",
+  "onboardingTrackFeature4": "Ежедневная серия чтения",
+  "onboardingGoalTitle": "Установите Годовую Цель",
+  "onboardingGoalSubtitle": "Сколько книг вы хотите прочитать в этом году?",
+  "goalPerMonth1": "1 в месяц",
+  "goalPerMonth2": "2 в месяц",
+  "goalPerMonth3": "3 в месяц",
+  "goalPerWeek1": "1 в неделю",
+  "encouragement12": "Отличное начало! Главное - постоянство.",
+  "encouragement24": "Хорошая цель! Полкниги в неделю.",
+  "encouragement36": "Амбициозно! Книга каждые 10 дней.",
+  "encouragement52": "Книжный червь! Книга в неделю.",
+  "continueReading": "Продолжить Чтение",
+  "continueReadingMessage": "Не забудьте продолжить читать \"{title}\"!",
+  "@continueReadingMessage": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "congratulations": "Поздравляем! \ud83c\udf89",
+  "booksFinishedThisYear": "Вы закончили {count} книг в этом году!",
+  "@booksFinishedThisYear": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingSuggestion": "Рекомендация для Чтения",
+  "booksWaitingInList": "{count} книг ждут в вашем списке. Как насчёт начать новую?",
+  "@booksWaitingInList": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "minutesAgo": "{count} минут назад",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "hoursAgo": "{count} часов назад",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysAgo": "{count} дней назад",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  }
+}

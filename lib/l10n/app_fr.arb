@@ -1,0 +1,503 @@
+{
+  "@@locale": "fr",
+  "appName": "Livres Cette Année",
+  "home": "Accueil",
+  "library": "Bibliothèque",
+  "stats": "Statistiques",
+  "settings": "Paramètres",
+  "booksThisYear": "Livres Cette Année",
+  "booksFinished": "Livres Terminés",
+  "yearlyGoal": "Objectif de Lecture (Annuel)",
+  "booksRemaining": "{count} livres restants",
+  "@booksRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalReached": "Objectif atteint! 🎉",
+  "quickAdd": "Ajout Rapide",
+  "addBook": "Ajouter un Livre",
+  "editBook": "Modifier le Livre",
+  "bookTitle": "Titre du Livre",
+  "author": "Auteur",
+  "status": "Statut",
+  "toRead": "À Lire",
+  "reading": "En Lecture",
+  "finished": "Terminé",
+  "abandoned": "Abandonné",
+  "startDate": "Date de Début",
+  "finishDate": "Date de Fin",
+  "tags": "Étiquettes",
+  "tagsHint": "Fiction, Science-Fiction, Classique",
+  "genre": "Genre",
+  "selectGenre": "Sélectionner un Genre",
+  "fiction": "Fiction",
+  "nonFiction": "Non-Fiction",
+  "mystery": "Mystère",
+  "thriller": "Thriller",
+  "romance": "Romance",
+  "scienceFiction": "Science-Fiction",
+  "fantasy": "Fantastique",
+  "biography": "Biographie",
+  "history": "Histoire",
+  "selfHelp": "Développement Personnel",
+  "business": "Affaires",
+  "philosophy": "Philosophie",
+  "poetry": "Poésie",
+  "other": "Autre",
+  "addBookImage": "Ajouter une Image du Livre",
+  "takePhoto": "Prendre une Photo",
+  "chooseFromGallery": "Choisir dans la Galerie",
+  "removeImage": "Supprimer l'Image",
+  "currentlyReading": "En Cours de Lecture",
+  "notes": "Notes",
+  "addNote": "Ajouter une Note",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "delete": "Supprimer",
+  "search": "Rechercher",
+  "filter": "Filtrer",
+  "all": "Tous",
+  "noBooks": "Pas encore de livres",
+  "noBooksDescription": "Commencez à suivre votre parcours de lecture",
+  "recentlyAdded": "Récemment Ajoutés",
+  "toReadList": "Liste de Lecture",
+  "favorites": "Mes Favoris",
+  "totalFinished": "Total Terminés",
+  "finishedThisMonth": "Ce Mois-ci",
+  "topAuthor": "Auteur Principal",
+  "averageTime": "Temps Moyen",
+  "days": "{count} jours",
+  "@days": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "advancedStats": "Statistiques Avancées",
+  "monthlyBreakdown": "Répartition Mensuelle",
+  "tagDistribution": "Distribution des Étiquettes",
+  "genreDistribution": "Distribution des Genres",
+  "last30Days": "30 Derniers Jours",
+  "premiumRequired": "Premium Requis",
+  "premiumFeature": "Cette fonctionnalité est réservée aux membres premium",
+  "unlockPremium": "Débloquer avec Premium",
+  "getPremium": "Obtenir Premium",
+  "yearlySubscription": "Abonnement Annuel",
+  "lifetimePurchase": "Achat à Vie",
+  "bestValue": "Meilleure Valeur",
+  "restorePurchases": "Restaurer les Achats",
+  "purchaseSuccess": "Achat réussi!",
+  "purchaseFailed": "Achat échoué",
+  "purchaseCancelled": "Achat annulé",
+  "restoreSuccess": "Achats restaurés",
+  "restoreFailed": "Aucun achat à restaurer",
+  "export": "Exporter",
+  "exportCSV": "Exporter CSV",
+  "exportPDF": "Exporter PDF",
+  "backup": "Sauvegarde",
+  "restore": "Restaurer",
+  "createBackup": "Créer une Sauvegarde",
+  "restoreBackup": "Restaurer la Sauvegarde",
+  "backupSuccess": "Sauvegarde créée",
+  "restoreSuccess": "Sauvegarde restaurée",
+  "theme": "Thème",
+  "light": "Clair",
+  "dark": "Sombre",
+  "language": "Langue",
+  "about": "À Propos",
+  "privacy": "Politique de Confidentialité",
+  "terms": "Conditions d'Utilisation",
+  "version": "Version",
+  "setGoal": "Définir un Objectif",
+  "editGoal": "Modifier l'Objectif",
+  "enterGoal": "Entrez votre objectif annuel",
+  "confirmDelete": "Supprimer ce livre?",
+  "yes": "Oui",
+  "no": "Non",
+  "required": "Requis",
+  "optional": "Optionnel",
+  "addFinishDate": "Ajouter une date de fin?",
+  "addFinishDateDescription": "Ce livre est marqué comme terminé mais n'a pas de date de fin",
+  
+  "searchBookOnline": "Rechercher un Livre en Ligne",
+  "searchOnline": "Rechercher en Ligne",
+  "manualEntry": "Saisie Manuelle",
+  "scanBarcode": "Scanner le Code-Barres",
+  "scanBarcodeHint": "Scannez le code-barres au dos du livre",
+  "purchaseLog": "Journal d'Achat",
+  "lendingInfo": "Informations de Prêt",
+  "purchaseDate": "Date d'Achat",
+  "platform": "Plateforme",
+  "price": "Prix",
+  "borrowedDate": "Date d'Emprunt",
+  "dueDate": "Date d'Échéance",
+  "lender": "Prêteur",
+  "notesOptional": "Notes (Optionnel)",
+  "isbn": "ISBN",
+  "pageCount": "Nombre de Pages",
+  "publishedDate": "Date de Publication",
+  "description": "Description",
+  "publisher": "Éditeur",
+  "addToFavorites": "Ajouter aux Favoris",
+  "removeFromFavorites": "Retirer des Favoris",
+  "noFavorites": "Pas encore de livres favoris",
+  "camera": "Caméra",
+  "gallery": "Galerie",
+  "selectDate": "Sélectionner une Date",
+  "today": "Aujourd'hui",
+  "autoDateEnabled": "Date automatique définie",
+  "currentPage": "Page Actuelle",
+  "readingProgress": "Progression de Lecture",
+  "daysReading": "Jours de lecture",
+  "addPhoto": "Ajouter une Photo",
+  "takePhotoNote": "Prendre une Photo pour la Note",
+  "choosePhotoNote": "Choisir une Photo pour la Note",
+  "noResultsFound": "Aucun livre trouvé",
+  "pages": "pages",
+  "onboarding1Title": "Suivez Votre Parcours de Lecture",
+  "onboarding1Description": "Gardez une trace de tous les livres que vous lisez tout au long de l'année. Fixez des objectifs et surveillez vos progrès.",
+  "onboarding2Title": "Organisez Votre Bibliothèque",
+  "onboarding2Description": "Catégorisez les livres par statut, ajoutez des étiquettes et créez votre liste de lecture personnelle.",
+  "onboarding3Title": "Prenez des Notes et Suivez les Progrès",
+  "onboarding3Description": "Ajoutez des notes avec des photos, suivez votre progression de lecture et consultez des statistiques détaillées.",
+  "onboarding4Title": "Débloquez les Fonctionnalités Premium",
+  "onboarding4Description": "Accédez aux statistiques avancées, aux livres illimités et exportez vos données de lecture.",
+  "getStarted": "Commencer",
+  "next": "Suivant",
+  "skip": "Passer",
+  "bookDetails": "Détails du Livre",
+  "searchMillionsOfBooks": "Recherchez des millions de livres en ligne",
+  "unknownAuthor": "Auteur Inconnu",
+  "editPurchaseInfo": "Modifier les Informations d'Achat",
+  "editLendingInfo": "Modifier les Informations de Prêt",
+  "photoNote": "Note photo",
+  "tapHeartToAddFavorites": "Appuyez sur l'icône cœur sur n'importe quel livre pour l'ajouter aux favoris",
+  "textNote": "Note texte",
+  "noToReadBooks": "Pas encore de livres dans votre liste de lecture",
+  "howToAddBook": "Comment souhaitez-vous ajouter un livre?",
+  "searchOnlineDescription": "Recherchez des millions de livres en ligne",
+  "manualEntryDescription": "Entrez les détails du livre manuellement",
+  "bookAddedSuccessfully": "Livre ajouté avec succès!",
+  "markAsRead": "Marquer comme Lu",
+  "selectFinishDate": "Sélectionner la Date de Fin",
+  "updatePage": "Mettre à Jour la Page",
+  "pageProgress": "Progression de Page",
+  "readingGoal": "Objectif de Lecture",
+  "appearance": "Apparence",
+  "data": "Données",
+  "aboutApp": "À Propos",
+  "upgradeToPremium": "Passer à Premium",
+  "unlockAllFeatures": "Débloquer toutes les fonctionnalités",
+  "exportData": "Exporter les Données",
+  "exportDataSubtitle": "Exporter en CSV ou PDF",
+  "backupData": "Sauvegarde",
+  "backupDataSubtitle": "Sauvegarder vos données",
+  "rateApp": "Noter l'App",
+  "shareWithFriends": "Partager avec des Amis",
+  "feedback": "Commentaires",
+  "couldNotOpenStore": "Impossible d'ouvrir le magasin",
+  "couldNotOpenEmail": "Impossible d'ouvrir l'app email",
+  "csvCreated": "Fichier CSV créé",
+  "pdfCreated": "Fichier PDF créé",
+  "exportError": "Erreur d'exportation",
+  "pdfError": "Erreur de création PDF",
+  "settingsLoadError": "Impossible de charger les paramètres",
+  "excelCompatible": "Compatible Excel",
+  "printableReport": "Rapport imprimable",
+  "books": "livres",
+  "inYourFavorites": "dans vos favoris",
+  "goodMorning": "Bonjour",
+  "goodAfternoon": "Bon après-midi",
+  "goodEvening": "Bonsoir",
+  "updatePageTitle": "Mettre à Jour la Page",
+  "coverPhoto": "Photo de Couverture",
+  "removeCover": "Supprimer la Couverture",
+  "completed": "terminé",
+  "seeAll": "Voir Tout",
+  "dailyStreak": "Série Quotidienne",
+  "mon": "Lun",
+  "tue": "Mar",
+  "wed": "Mer",
+  "thu": "Jeu",
+  "fri": "Ven",
+  "sat": "Sam",
+  "sun": "Dim",
+  "streakDays": "Série de {count} jours",
+  "@streakDays": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepItUp": "Continuez comme ça!",
+  "startReading": "Commencez à lire aujourd'hui!",
+  "expandYourLibrary": "Agrandissez votre bibliothèque",
+  "tips": "Conseils",
+  "tipSearchOnline": "Recherchez en ligne pour trouver des livres avec couvertures et détails automatiquement",
+  "tipBarcode": "Scannez le code-barres du livre pour une saisie rapide",
+  "tipManual": "Utilisez la saisie manuelle pour les livres non trouvés en ligne",
+  "notifications": "Notifications",
+  "noNotifications": "Aucune notification",
+  "noNotificationsDescription": "Vous êtes à jour! Revenez plus tard pour les mises à jour.",
+  "showMore": "Afficher plus",
+  "showLess": "Afficher moins",
+  "noAds": "Sans Publicité",
+  "noAdsDesc": "Profitez de la lecture sans interruptions",
+  "unlimitedBooks": "Livres Illimités",
+  "unlimitedBooksDesc": "Ajoutez autant de livres que vous voulez",
+  "advancedStatsDesc": "Analyses détaillées et graphiques",
+  "cloudBackup": "Sauvegarde Cloud",
+  "cloudBackupDesc": "Gardez vos données en sécurité et synchronisées",
+  "pdfExport": "Export PDF",
+  "pdfExportDesc": "Exportez votre liste de livres en PDF",
+  "customThemes": "Thèmes Personnalisés",
+  "customThemesDesc": "Personnalisez votre expérience de lecture",
+  "year": "an",
+  "subscribe": "S'abonner Maintenant",
+  "cancelAnytime": "Annulez à tout moment",
+  "noPurchasesToRestore": "Aucun achat à restaurer",
+  "welcomeToPremium": "Bienvenue dans Premium! Profitez de toutes les fonctionnalités.",
+  "continueText": "Continuer",
+  "close": "Fermer",
+  "yearlyPrice": "15,99$/an",
+  "onboardingPremiumTitle": "Libérez Tout Votre Potentiel",
+  "onboardingPremiumSubtitle": "Tirez le meilleur parti de votre parcours de lecture",
+  "maybeLater": "Peut-être Plus Tard",
+  "sortBy": "Trier par",
+  "recentlyAddedSort": "Ajouté récemment",
+  "bookTitleSort": "Titre du livre",
+  "authorNameSort": "Nom de l'auteur",
+  "booksCount": "{count} livres",
+  "@booksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "congratsGoalReached": " Félicitations! Vous avez atteint votre objectif!",
+  "readingStreak": "Série de Lecture",
+  "currentStreak": "Série Actuelle",
+  "longestStreak": "Plus Longue Série",
+  "thisWeek": "Cette Semaine",
+  "monthlyReading": "Lecture Mensuelle",
+  "detailedStats": "Statistiques Détaillées",
+  "totalBooks": "Total des Livres",
+  "totalPages": "Total des Pages",
+  "avgPagesPerBook": "Pages Moy./Livre",
+  "avgDaysPerBook": "Jours Moy./Livre",
+  "mostReadGenre": "Genre le Plus Lu",
+  "mostReadAuthor": "Auteur le Plus Lu",
+  "completionRate": "Taux d'Achèvement",
+  "pagesRead": "Pages Lues",
+  "percentCompleted": "{percent}% terminé",
+  "@percentCompleted": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "removeCoverPhoto": "Supprimer la Couverture",
+  "notificationTitle": "Notification",
+  "markAsReadNotification": "Marquer comme lu",
+  "deleteNotification": "Supprimer",
+  "colorTheme": "Thème de Couleur",
+  "settingsLoadError": "Impossible de charger les paramètres",
+  "lastBackup": "Dernière sauvegarde: {date}",
+  "@lastBackup": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "noBackupYet": "Pas encore de sauvegarde",
+  "backupNow": "Sauvegarder",
+  "backupSubtitle": "Sauvegardez vos livres dans le cloud",
+  "restoreNow": "Restaurer",
+  "restoreSubtitle": "Restaurer la sauvegarde du cloud",
+  "booksBackedUp": "{count} livres sauvegardés avec succès",
+  "@booksBackedUp": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "backupFailed": "Sauvegarde échouée",
+  "restoreConfirmTitle": "Restaurer la Sauvegarde",
+  "restoreConfirmMessage": "La sauvegarde du cloud sera restaurée. Vos livres existants seront conservés, les livres de la sauvegarde seront ajoutés. Voulez-vous continuer?",
+  "booksRestored": "{count} livres restaurés avec succès",
+  "@booksRestored": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "restoreFailed": "Restauration échouée",
+  "shareAppMessage": "Essayez l'app Livres Cette Année! Suivez vos objectifs de lecture et gérez votre collection. \ud83d\udcda\n\nhttps://play.google.com/store/apps/details?id=com.example.booksthisyear",
+  "shareAppSubject": "Livres Cette Année",
+  "feedbackEmailSubject": "Livres Cette Année - Commentaires",
+  "feedbackEmailBody": "Bonjour,\n\n",
+  "statsLoading": "Chargement des statistiques...",
+  "statsError": "Impossible de charger les statistiques",
+  "startReadingToday": "Commencez à lire aujourd'hui et créez une série!",
+  "booksLabel": "Livres",
+  "addFavoritesHint": "Ajoutez vos livres préférés aux favoris\net accédez-y facilement",
+  "tapHeartHint": "Appuyez sur l'icône cœur sur une carte",
+  "noCurrentlyReading": "Vous ne lisez aucun livre en ce moment",
+  "selectBookToRead": "Sélectionnez un livre et commencez à lire",
+  "selectBook": "Sélectionner un Livre \u2192",
+  "tryDifferentKeywords": "Essayez différents mots-clés\nou ajoutez un nouveau livre",
+  "booksPerMonthGreat": "Vous lisez {count} livres par mois - excellent rythme!",
+  "@booksPerMonthGreat": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "booksPerMonthSteady": "Vous lisez {count} livres par mois - progrès constant.",
+  "@booksPerMonthSteady": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "totalBooksRead": "Vous avez lu {count} livres cette année. Chaque livre compte!",
+  "@totalBooksRead": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesReadInsight": "Vous avez lu {pages} pages - c'est {books} livres moyens!",
+  "@pagesReadInsight": {
+    "placeholders": {
+      "pages": {"type": "int"},
+      "books": {"type": "int"}
+    }
+  },
+  "pagesPerDayBookworm": "{count} pages par jour - rat de bibliothèque!",
+  "@pagesPerDayBookworm": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesPerDayAverage": "Vous lisez en moyenne {count} pages par jour.",
+  "@pagesPerDayAverage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "addBooksForStats": "Ajoutez des livres pour créer vos statistiques personnelles!",
+  "everyBookIsAStep": "Chaque livre est un pas. Continuez!",
+  "addGenreHint": "Ajoutez des genres à vos livres\npour enrichir vos statistiques",
+  "halfwayThere": "\ud83d\udcda Vous avez passé la moitié! Continuez!",
+  "everyBookNewWorld": "\u2728 Chaque livre est un nouveau monde. Continuez à lire!",
+  "firstStepImportant": "\ud83d\udcd6 Le premier pas est le plus important. Commencez!",
+  "goalBooksCount": " / {count} livres",
+  "@goalBooksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "tooltipBooks": "{count} livres",
+  "@tooltipBooks": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysCount": "{count} jours",
+  "@daysCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingStreakLabel": "Série de lecture",
+  "streakDaysLabel": "Jours Série",
+  "streakDaysFire": "{count} jours de série! \ud83d\udd25",
+  "@streakDaysFire": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepStreakAlive": "Gardez votre série de {count} jours!",
+  "@keepStreakAlive": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "didntReadToday": "Vous n'avez pas lu aujourd'hui, ne perdez pas votre série!",
+  "greatStreak": "\ud83d\udd25 {count} jours de série! Vous êtes incroyable!",
+  "@greatStreak": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalCompleted": "\ud83c\udf89 Vous avez atteint votre objectif annuel! En définir un nouveau?",
+  "monthJan": "J",
+  "monthFeb": "F",
+  "monthMar": "M",
+  "monthApr": "A",
+  "monthMay": "M",
+  "monthJun": "J",
+  "monthJul": "J",
+  "monthAug": "A",
+  "monthSep": "S",
+  "monthOct": "O",
+  "monthNov": "N",
+  "monthDec": "D",
+  "dayMon": "L",
+  "dayTue": "M",
+  "dayWed": "M",
+  "dayThu": "J",
+  "dayFri": "V",
+  "daySat": "S",
+  "daySun": "D",
+  "viewOnboarding": "Voir le Tutoriel",
+  "tutorial": "Tutoriel",
+  "onboardingWelcomeTitle": "Votre Voyage de Lecture\nCommence Ici",
+  "onboardingWelcomeSubtitle": "Suivez les livres que vous lisez,\nprenez des notes et atteignez vos objectifs",
+  "onboardingTrackTitle": "Suivez Tout",
+  "onboardingTrackFeature1": "Livres lus et à lire",
+  "onboardingTrackFeature2": "Notes et citations",
+  "onboardingTrackFeature3": "Statistiques détaillées",
+  "onboardingTrackFeature4": "Série de lecture quotidienne",
+  "onboardingGoalTitle": "Définissez Votre Objectif Annuel",
+  "onboardingGoalSubtitle": "Combien de livres voulez-vous lire cette année?",
+  "goalPerMonth1": "1 par mois",
+  "goalPerMonth2": "2 par mois",
+  "goalPerMonth3": "3 par mois",
+  "goalPerWeek1": "1 par semaine",
+  "encouragement12": "Excellent début! La régularité est clé.",
+  "encouragement24": "Bel objectif! Un demi-livre par semaine.",
+  "encouragement36": "Ambitieux! Un livre tous les 10 jours.",
+  "encouragement52": "Rat de bibliothèque! Un livre par semaine.",
+  "continueReading": "Continuer à Lire",
+  "continueReadingMessage": "N'oubliez pas de continuer à lire \"{title}\"!",
+  "@continueReadingMessage": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "congratulations": "Félicitations! \ud83c\udf89",
+  "booksFinishedThisYear": "Vous avez terminé {count} livres cette année!",
+  "@booksFinishedThisYear": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingSuggestion": "Suggestion de Lecture",
+  "booksWaitingInList": "{count} livres attendent dans votre liste. Pourquoi ne pas en commencer un nouveau?",
+  "@booksWaitingInList": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "minutesAgo": "il y a {count} minutes",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "hoursAgo": "il y a {count} heures",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysAgo": "il y a {count} jours",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  }
+}

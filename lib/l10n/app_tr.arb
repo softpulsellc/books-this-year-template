@@ -1,0 +1,511 @@
+{
+  "@@locale": "tr",
+  "appName": "Bu Yıl Okuduklarım",
+  "home": "Ana Sayfa",
+  "library": "Kütüphane",
+  "stats": "İstatistikler",
+  "settings": "Ayarlar",
+  "booksThisYear": "Bu Yıl Okuduklarım",
+  "booksFinished": "Bitirilen Kitaplar",
+  "yearlyGoal": "Okuma Hedefi (Yıllık)",
+  "booksRemaining": "{count} kitap kaldı",
+  "@booksRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalReached": "Hedefe ulaşıldı! 🎉",
+  "quickAdd": "Hızlı Ekle",
+  "addBook": "Kitap Ekle",
+  "editBook": "Kitabı Düzenle",
+  "bookTitle": "Kitap Adı",
+  "author": "Yazar",
+  "status": "Durum",
+  "toRead": "Okunacak",
+  "reading": "Okunuyor",
+  "finished": "Bitti",
+  "abandoned": "Vazgeçti",
+  "startDate": "Başlangıç Tarihi",
+  "finishDate": "Bitiş Tarihi",
+  "tags": "Etiketler",
+  "tagsHint": "Kurgu, Bilim Kurgu, Klasik",
+  "genre": "Tür",
+  "selectGenre": "Tür Seçin",
+  "fiction": "Kurgu",
+  "nonFiction": "Kurgu Dışı",
+  "mystery": "Gizem",
+  "thriller": "Gerilim",
+  "romance": "Romantik",
+  "scienceFiction": "Bilim Kurgu",
+  "fantasy": "Fantastik",
+  "biography": "Biyografi",
+  "history": "Tarih",
+  "selfHelp": "Kişisel Gelişim",
+  "business": "İş",
+  "philosophy": "Felsefe",
+  "poetry": "Şiir",
+  "other": "Diğer",
+  "addBookImage": "Kitap Görseli Ekle",
+  "takePhoto": "Fotoğraf Çek",
+  "chooseFromGallery": "Galeriden Seç",
+  "removeImage": "Görseli Kaldır",
+  "currentlyReading": "Şu Anda Okunanlar",
+  "notes": "Notlar",
+  "addNote": "Not Ekle",
+  "save": "Kaydet",
+  "cancel": "İptal",
+  "delete": "Sil",
+  "search": "Ara",
+  "filter": "Filtrele",
+  "all": "Tümü",
+  "noBooks": "Henüz kitap yok",
+  "noBooksDescription": "Okuma yolculuğunuzu takip etmeye başlayın",
+  "recentlyAdded": "Son Eklenenler",
+  "toReadList": "Daha Sonra Okunacaklar",
+  "favorites": "Favorilerim",
+  "totalFinished": "Toplam Bitirilen",
+  "finishedThisMonth": "Bu Ay",
+  "topAuthor": "En Çok Okunan Yazar",
+  "averageTime": "Ortalama Süre",
+  "days": "{count} gün",
+  "@days": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "advancedStats": "Gelişmiş İstatistikler",
+  "monthlyBreakdown": "Aylık Dağılım",
+  "tagDistribution": "Etiket Dağılımı",
+  "genreDistribution": "Tür Dağılımı",
+  "last30Days": "Son 30 Gün",
+  "premiumRequired": "Premium Gerekli",
+  "premiumFeature": "Bu özellik premium üyeler içindir",
+  "unlockPremium": "Premium ile Aç",
+  "getPremium": "Premium Al",
+  "yearlySubscription": "Yıllık Abonelik",
+  "lifetimePurchase": "Ömür Boyu",
+  "bestValue": "En İyi Değer",
+  "restorePurchases": "Satın Alımları Geri Yükle",
+  "purchaseSuccess": "Satın alma başarılı!",
+  "purchaseFailed": "Satın alma başarısız",
+  "purchaseCancelled": "Satın alma iptal edildi",
+  "restoreSuccess": "Satın alımlar geri yüklendi",
+  "restoreFailed": "Geri yüklenecek satın alım yok",
+  "export": "Dışa Aktar",
+  "exportCSV": "CSV Olarak Dışa Aktar",
+  "exportPDF": "PDF Olarak Dışa Aktar",
+  "backup": "Yedekle",
+  "restore": "Geri Yükle",
+  "createBackup": "Yedek Oluştur",
+  "restoreBackup": "Yedeği Geri Yükle",
+  "backupSuccess": "Yedek oluşturuldu",
+  "restoreSuccess": "Yedek geri yüklendi",
+  "theme": "Tema",
+  "light": "Açık",
+  "dark": "Koyu",
+  "language": "Dil",
+  "about": "Hakkında",
+  "privacy": "Gizlilik Politikası",
+  "terms": "Kullanım Şartları",
+  "version": "Sürüm",
+  "setGoal": "Hedef Belirle",
+  "editGoal": "Hedefi Düzenle",
+  "enterGoal": "Yıllık hedefinizi girin",
+  "confirmDelete": "Bu kitabı silmek istediğinize emin misiniz?",
+  "yes": "Evet",
+  "no": "Hayır",
+  "required": "Zorunlu",
+  "optional": "Opsiyonel",
+  "addFinishDate": "Bitiş tarihi eklensin mi?",
+  "addFinishDateDescription": "Bu kitap bitmiş olarak işaretli ancak bitiş tarihi yok",
+  
+  "searchBookOnline": "Kitabı Çevrimiçi Ara",
+  "searchOnline": "Çevrimiçi Ara",
+  "manualEntry": "Manuel Giriş",
+  "scanBarcode": "Barkod Tara",
+  "scanBarcodeHint": "Kitabın arkasındaki barkodu taratın",
+  "purchaseLog": "Satın Alma Günlüğü",
+  "lendingInfo": "Ödünç Bilgisi",
+  "purchaseDate": "Satın Alma Tarihi",
+  "platform": "Platform",
+  "price": "Fiyat",
+  "borrowedDate": "Ödünç Alınma Tarihi",
+  "dueDate": "İade Tarihi",
+  "lender": "Ödünç Veren",
+  "notesOptional": "Notlar (Opsiyonel)",
+  "isbn": "ISBN",
+  "pageCount": "Sayfa Sayısı",
+  "publishedDate": "Yayın Tarihi",
+  "description": "Açıklama",
+  "publisher": "Yayınevi",
+  "addToFavorites": "Favorilere Ekle",
+  "removeFromFavorites": "Favorilerden Çıkar",
+  "noFavorites": "Henüz favori kitabınız yok",
+  "camera": "Kamera",
+  "gallery": "Galeri",
+  "selectDate": "Tarih Seç",
+  "today": "Bugün",
+  "autoDateEnabled": "Otomatik tarih ayarlandı",
+  "currentPage": "Mevcut Sayfa",
+  "readingProgress": "Okuma İlerlemesi",
+  "daysReading": "Okuma günleri",
+  "addPhoto": "Fotoğraf Ekle",
+  "takePhotoNote": "Not için Fotoğraf Çek",
+  "choosePhotoNote": "Not için Fotoğraf Seç",
+  "noResultsFound": "Kitap bulunamadı",
+  "pages": "sayfa",
+  "onboarding1Title": "Okuma Yolculuğunuzu Takip Edin",
+  "onboarding1Description": "Yıl boyunca okuduğunuz tüm kitapları takip edin. Hedefler belirleyin ve ilerlemenizi izleyin.",
+  "onboarding2Title": "Kütüphanenizi Düzenleyin",
+  "onboarding2Description": "Kitapları duruma göre kategorize edin, etiketler ekleyin ve kişisel okuma listenizi oluşturun.",
+  "onboarding3Title": "Not Alın ve İlerlemeyi Takip Edin",
+  "onboarding3Description": "Fotoğraflı notlar ekleyin, okuma ilerlemenizi takip edin ve detaylı istatistikleri görün.",
+  "onboarding4Title": "Premium Özelliklerin Kilidini Açın",
+  "onboarding4Description": "Gelişmiş istatistiklere, sınırsız kitaplara ve okuma verilerinizi dışa aktarma özelliğine erişin.",
+  "getStarted": "Başlayın",
+  "next": "İleri",
+  "skip": "Atla",
+  "bookDetails": "Kitap Detayları",
+  "searchMillionsOfBooks": "Milyonlarca kitabı çevrimiçi arayın",
+  "unknownAuthor": "Bilinmeyen Yazar",
+  "editPurchaseInfo": "Satın Alma Bilgisini Düzenle",
+  "editLendingInfo": "Ödünç Bilgisini Düzenle",
+  "photoNote": "Fotoğraf notu",
+  "tapHeartToAddFavorites": "Favorilere eklemek için herhangi bir kitaptaki kalp simgesine dokunun",
+  "textNote": "Metin notu",
+  "noToReadBooks": "Henüz okunacak kitap yok",
+  "howToAddBook": "Nasıl kitap eklemek istersiniz?",
+  "searchOnlineDescription": "Milyonlarca kitabı çevrimiçi arayın",
+  "manualEntryDescription": "Kitap detaylarını manuel olarak girin",
+  "bookAddedSuccessfully": "Kitap başarıyla eklendi!",
+  "bookStatusUpdated": "Kitap durumu güncellendi!",
+  "bookAlreadyExists": "Kitap Zaten Mevcut",
+  "bookAlreadyExistsMessage": "\"{title}\" kitabı zaten kütüphanenizde \"{currentStatus}\" olarak kayıtlı. \"{newStatus}\" olarak değiştirmek ister misiniz?",
+  "changeStatus": "Durumu Değiştir",
+  "markAsRead": "Okundu Olarak İşaretle",
+  "selectFinishDate": "Bitiş Tarihi Seç",
+  "updatePage": "Sayfa Güncelle",
+  "pageProgress": "Sayfa İlerlemesi",
+  "readingGoal": "Okuma Hedefi",
+  "appearance": "Görünüm",
+  "data": "Veri",
+  "aboutApp": "Hakkında",
+  "upgradeToPremium": "Premium'a Yükselt",
+  "unlockAllFeatures": "Tüm özelliklerin kilidini aç",
+  "exportData": "Veriyi Dışa Aktar",
+  "exportDataSubtitle": "CSV veya PDF olarak dışa aktar",
+  "backupData": "Yedekleme",
+  "backupDataSubtitle": "Verilerinizi yedekleyin",
+  "rateApp": "Uygulamayı Değerlendir",
+  "shareWithFriends": "Arkadaşlarınla Paylaş",
+  "feedback": "Geri Bildirim",
+  "couldNotOpenStore": "Mağaza açılamadı",
+  "couldNotOpenEmail": "E-posta uygulaması açılamadı",
+  "csvCreated": "CSV dosyası oluşturuldu",
+  "pdfCreated": "PDF dosyası oluşturuldu",
+  "exportError": "Dışa aktarma hatası",
+  "pdfError": "PDF oluşturma hatası",
+  "settingsLoadError": "Ayarlar yüklenemedi",
+  "excelCompatible": "Excel ile uyumlu",
+  "printableReport": "Yazdırılabilir rapor",
+  "books": "kitap",
+  "inYourFavorites": "favorilerinizde",
+  "goodMorning": "Günaydın",
+  "goodAfternoon": "İyi günler",
+  "goodEvening": "İyi akşamlar",
+  "updatePageTitle": "Sayfa Güncelle",
+  "coverPhoto": "Kapak Fotoğrafı",
+  "removeCover": "Kapağı Kaldır",
+  "completed": "tamamlandı",
+  "seeAll": "Tümünü Gör",
+  "dailyStreak": "Günlük Seri",
+  "mon": "Pzt",
+  "tue": "Sal",
+  "wed": "Çar",
+  "thu": "Per",
+  "fri": "Cum",
+  "sat": "Cmt",
+  "sun": "Paz",
+  "streakDays": "{count} günlük seri",
+  "@streakDays": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepItUp": "Böyle devam et!",
+  "startReading": "Bugün okumaya başla!",
+  "expandYourLibrary": "Kütüphaneni genişlet",
+  "tips": "İpuçları",
+  "tipSearchOnline": "Kapak resmi ve detayları otomatik bulmak için çevrimiçi arama yapın",
+  "tipBarcode": "Hızlı giriş için kitabın arkasındaki barkodu tarayın",
+  "tipManual": "Çevrimiçi bulunamayan kitaplar için manuel giriş kullanın",
+  "notifications": "Bildirimler",
+  "noNotifications": "Bildirim yok",
+  "noNotificationsDescription": "Her şey güncel! Güncellemeler için daha sonra tekrar kontrol edin.",
+  "showMore": "Daha fazla göster",
+  "showLess": "Daha az göster",
+  "noAds": "Reklamsız Deneyim",
+  "noAdsDesc": "Kesintisiz okuma keyfinin tadını çıkarın",
+  "unlimitedBooks": "Sınırsız Kitap",
+  "unlimitedBooksDesc": "İstediğiniz kadar kitap ekleyin",
+  "advancedStatsDesc": "Detaylı analiz ve grafikler",
+  "cloudBackup": "Bulut Yedekleme",
+  "cloudBackupDesc": "Verilerinizi güvende tutun",
+  "pdfExport": "PDF Dışa Aktarma",
+  "pdfExportDesc": "Kitap listenizi PDF olarak indirin",
+  "customThemes": "Özel Temalar",
+  "customThemesDesc": "Okuma deneyiminizi kişiselleştirin",
+  "weekly": "Haftalık",
+  "monthly": "Aylık",
+  "yearly": "Yıllık",
+  "year": "yıl",
+  "subscribe": "Abone Ol",
+  "cancelAnytime": "İstediğiniz zaman iptal edin",
+  "noPurchasesToRestore": "Geri yüklenecek satın alma yok",
+  "welcomeToPremium": "Premium'a hoş geldiniz! Tüm özelliklerin keyfini çıkarın.",
+  "continueText": "Devam",
+  "close": "Kapat",
+  "yearlyPrice": "₺549,99/yıl",
+  "onboardingPremiumTitle": "Tüm Potansiyelini Aç",
+  "onboardingPremiumSubtitle": "Okuma yolculuğundan en iyi şekilde yararlanın",
+  "maybeLater": "Belki Sonra",
+  "sortBy": "Sıralama",
+  "recentlyAddedSort": "Son eklenen",
+  "bookTitleSort": "Kitap adı",
+  "authorNameSort": "Yazar adı",
+  "booksCount": "{count} kitap",
+  "@booksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "congratsGoalReached": "🎉 Tebrikler! Hedefinize ulaştınız!",
+  "readingStreak": "Okuma Serisi",
+  "currentStreak": "Mevcut Seri",
+  "longestStreak": "En Uzun Seri",
+  "thisWeek": "Bu Hafta",
+  "monthlyReading": "Aylık Okuma",
+  "detailedStats": "Detaylı İstatistikler",
+  "totalBooks": "Toplam Kitap",
+  "totalPages": "Toplam Sayfa",
+  "avgPagesPerBook": "Ort. Sayfa/Kitap",
+  "avgDaysPerBook": "Ort. Gün/Kitap",
+  "mostReadGenre": "En Çok Okunan Tür",
+  "mostReadAuthor": "En Çok Okunan Yazar",
+  "completionRate": "Tamamlanma Oranı",
+  "pagesRead": "Okunan Sayfa",
+  "percentCompleted": "%{percent} tamamlandı",
+  "@percentCompleted": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "removeCoverPhoto": "Kapağı Kaldır",
+  "notificationTitle": "Bildirim",
+  "markAsReadNotification": "Okundu olarak işaretle",
+  "deleteNotification": "Sil",
+  "colorTheme": "Renk Teması",
+  "settingsLoadError": "Ayarlar yüklenemedi",
+  "lastBackup": "Son yedekleme: {date}",
+  "@lastBackup": {
+    "placeholders": {
+      "date": {"type": "String"}
+    }
+  },
+  "noBackupYet": "Henüz yedekleme yapılmadı",
+  "backupNow": "Yedekle",
+  "backupSubtitle": "Kitaplarınızı buluta yedekleyin",
+  "restoreNow": "Geri Yükle",
+  "restoreSubtitle": "Buluttaki yedeği geri yükleyin",
+  "booksBackedUp": "{count} kitap başarıyla yedeklendi",
+  "@booksBackedUp": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "backupFailed": "Yedekleme başarısız",
+  "restoreConfirmTitle": "Geri Yükle",
+  "restoreConfirmMessage": "Buluttaki yedek geri yüklenecek. Mevcut kitaplarınız korunacak, yedekteki kitaplar eklenecektir. Devam etmek istiyor musunuz?",
+  "booksRestored": "{count} kitap başarıyla geri yüklendi",
+  "@booksRestored": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "restoreFailed": "Geri yükleme başarısız",
+  "shareAppMessage": "Bu Yıl Okuduklarım uygulamasını dene! Okuma hedeflerini takip et ve kitap koleksiyonunu yönet. \ud83d\udcda\n\nhttps://play.google.com/store/apps/details?id=com.example.booksthisyear",
+  "shareAppSubject": "Bu Yıl Okuduklarım",
+  "feedbackEmailSubject": "Bu Yıl Okuduklarım - Geri Bildirim",
+  "feedbackEmailBody": "Merhaba,\n\n",
+  "statsLoading": "İstatistikler yükleniyor...",
+  "statsError": "İstatistikler yüklenemedi",
+  "longestStreak": "En uzun",
+  "startReadingToday": "Bugün okumaya başla ve seri oluştur!",
+  "booksLabel": "Kitap",
+  "addFavoritesHint": "Sevdiğin kitapları favorilere ekle\nve kolayca ulaş",
+  "tapHeartHint": "Kitap kartında kalp ikonuna dokun",
+  "noCurrentlyReading": "Şu an okudun kitap yok",
+  "selectBookToRead": "Bir kitap seç ve okumaya başla",
+  "selectBook": "Kitap Seç \u2192",
+  "tryDifferentKeywords": "Farklı anahtar kelimeler dene\nveya yeni kitap ekle",
+  "booksPerMonthGreat": "Ayda {count} kitap okuyorsun - harika bir tempo!",
+  "@booksPerMonthGreat": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "booksPerMonthSteady": "Ayda {count} kitap ile istikrarlı gidiyorsun.",
+  "@booksPerMonthSteady": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "totalBooksRead": "Bu yıl {count} kitap okudun. Her kitap değerli!",
+  "@totalBooksRead": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesReadInsight": "{pages} sayfa okudun - bu {books} ortalama kitap!",
+  "@pagesReadInsight": {
+    "placeholders": {
+      "pages": {"type": "int"},
+      "books": {"type": "int"}
+    }
+  },
+  "pagesPerDayBookworm": "Günde {count} sayfa - kitap kurdu!",
+  "@pagesPerDayBookworm": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "pagesPerDayAverage": "Günde ortalama {count} sayfa okuyorsun.",
+  "@pagesPerDayAverage": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "addBooksForStats": "Kitap ekleyerek kişisel istatistiklerini oluştur!",
+  "everyBookIsAStep": "Her kitap bir adım. Devam et!",
+  "addGenreHint": "Kitaplarına tür ekleyerek\nistatistiklerini zenginleştir",
+  "halfwayThere": "\ud83d\udcda Yarıyı geçtin! Devam et!",
+  "everyBookNewWorld": "\u2728 Her kitap yeni bir dünya. Okumaya devam!",
+  "firstStepImportant": "\ud83d\udcd6 İlk adım en önemlisi. Başla!",
+  "goalBooksCount": " / {count} kitap",
+  "@goalBooksCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "tooltipBooks": "{count} kitap",
+  "@tooltipBooks": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysCount": "{count} gün",
+  "@daysCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingStreakLabel": "Okuma serisi",
+  "streakDaysLabel": "Gün Seri",
+  "streakDaysFire": "{count} günlük seri! \ud83d\udd25",
+  "@streakDaysFire": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "keepStreakAlive": "{count} günlük seriyi koru!",
+  "@keepStreakAlive": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "didntReadToday": "Bugün henüz okumadın, serini kaybetme!",
+  "greatStreak": "\ud83d\udd25 {count} günlük seri! Muhteşem gidiyorsun!",
+  "@greatStreak": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "goalCompleted": "\ud83c\udf89 Yıllık hedefini tamamladın! Yeni hedef koy?",
+  "monthJan": "O",
+  "monthFeb": "Ş",
+  "monthMar": "M",
+  "monthApr": "N",
+  "monthMay": "M",
+  "monthJun": "H",
+  "monthJul": "T",
+  "monthAug": "A",
+  "monthSep": "E",
+  "monthOct": "E",
+  "monthNov": "K",
+  "monthDec": "A",
+  "dayMon": "Pt",
+  "dayTue": "Sa",
+  "dayWed": "Ça",
+  "dayThu": "Pe",
+  "dayFri": "Cu",
+  "daySat": "Ct",
+  "daySun": "Pa",
+  "viewOnboarding": "Tanıtımı Gör",
+  "tutorial": "Tanıtım",
+  "onboardingWelcomeTitle": "Okuma Yolculuğun\nBurada Başlıyor",
+  "onboardingWelcomeSubtitle": "Okuduğun kitapları takip et,\nnotlar al ve hedeflerine ulaş",
+  "onboardingTrackTitle": "Her Şeyi Takip Et",
+  "onboardingTrackFeature1": "Okuduğun ve okuyacağın kitaplar",
+  "onboardingTrackFeature2": "Notlar ve alıntılar",
+  "onboardingTrackFeature3": "Detaylı okuma istatistikleri",
+  "onboardingTrackFeature4": "Günlük okuma serisi",
+  "onboardingGoalTitle": "Yıllık Hedefini Belirle",
+  "onboardingGoalSubtitle": "Bu yıl kaç kitap okumak istiyorsun?",
+  "goalPerMonth1": "Ayda 1",
+  "goalPerMonth2": "Ayda 2",
+  "goalPerMonth3": "Ayda 3",
+  "goalPerWeek1": "Haftada 1",
+  "encouragement12": "Harika başlangıç! Tutarlılık önemli.",
+  "encouragement24": "Güzel hedef! Haftada yarım kitap.",
+  "encouragement36": "İddialı! Her 10 günde bir kitap.",
+  "encouragement52": "Kitap kurdu! Haftada bir kitap hedefi.",
+  "continueReading": "Okumaya Devam Et",
+  "continueReadingMessage": "\"{title}\" kitabını okumaya devam etmeyi unutma!",
+  "@continueReadingMessage": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "congratulations": "Tebrikler! \ud83c\udf89",
+  "booksFinishedThisYear": "Bu yıl {count} kitap bitirdin!",
+  "@booksFinishedThisYear": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "readingSuggestion": "Okuma Önerisi",
+  "booksWaitingInList": "Okuma listende {count} kitap bekliyor. Yeni bir kitaba başlamaya ne dersin?",
+  "@booksWaitingInList": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "minutesAgo": "{count} dakika önce",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "hoursAgo": "{count} saat önce",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "daysAgo": "{count} gün önce",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  }
+}
